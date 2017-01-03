@@ -33,19 +33,19 @@ We want to display the following list :
 And be able to display only the Process level 3 that have the association with a chosen Sites or Applications (you can put as much association type you want)
 
 Here is a list with the associations
-![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/1.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByExternalAssociation/master/screen/1.png)
 
 The layout configure like this : 
-![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/2.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByExternalAssociation/master/screen/2.png)
 
 and here is the result if we select Paris
-![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/3.png)
-![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/4.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByExternalAssociation/master/screen/3.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByExternalAssociation/master/screen/4.png)
 Here we see all the Process level 2 which are in Paris
 
 We can select 1 or more association.(See option to see the behaviour of the list)
-![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/5.png)
-![](https://raw.githubusercontent.com/nevakee716/FilterByContextualAssociation/master/screen/6.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByExternalAssociation/master/screen/5.png)
+![](https://raw.githubusercontent.com/nevakee716/FilterByExternalAssociation/master/screen/6.png)
 Here we see all the Process level 2 which are in Paris or(can be modify with option) in Lyon
 
 
