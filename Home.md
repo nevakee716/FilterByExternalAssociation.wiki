@@ -42,11 +42,13 @@ The layout configure like this :
 and here is the result if we select Paris
 <img src="https://raw.githubusercontent.com/nevakee716/FilterByExternalAssociation/master/screen/3.png" alt="Drawing" style="width: 95%;"/>
 <img src="https://raw.githubusercontent.com/nevakee716/FilterByExternalAssociation/master/screen/4.png" alt="Drawing" style="width: 95%;"/>
+
 Here we see all the Process level 2 which are in Paris
 
 We can select 1 or more association.(See option to see the behaviour of the list)
 <img src="https://raw.githubusercontent.com/nevakee716/FilterByExternalAssociation/master/screen/5.png" alt="Drawing" style="width: 95%;"/>
 <img src="https://raw.githubusercontent.com/nevakee716/FilterByExternalAssociation/master/screen/6.png" alt="Drawing" style="width: 95%;"/>
+
 Here we see all the Process level 2 which are in Paris or(can be modify with option) in Lyon
 
 
