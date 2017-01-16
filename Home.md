@@ -14,6 +14,8 @@ DisplayName : Set the layout javascript class name you want to use to display th
 
 Filter In : Set the id(s) of the node(s) which should be display if the association exists
 
+Filter Out: Set the id(s) of the node(s) which should be display if the association doesn't exists
+
 Display if all selected association of an association type : Element need to have all selected association of an association type to be displayed
 
 Display if at least one association in all association type : Element need to have at least one association in all association type to be displayed
