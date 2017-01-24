@@ -1,4 +1,4 @@
-| **Name** | **Filter By External Association** | **Version** | 1.2 |
+| **Name** | **Filter By External Association** | **Version** | 1.3 |
 | --- | --- | --- | --- |
 | **Updated by** | Mathias PFAUWADEL |
 
@@ -19,6 +19,15 @@ Filter Out: Set the id(s) of the node(s) which should be display if the associat
 Display if all selected association of an association type : Element need to have all selected association of an association type to be displayed
 
 Display if at least one association in all association type : Element need to have at least one association in all association type to be displayed
+
+Use Layout : Set the layout javascript class name you want to use to display this node
+
+Others Option : If Use Layout is a custom layout, you can pass custom option by here following this schema =>
+
+Option1:ValueOption1:TypeOption1#Option2:ValueOption2:TypeOption2......
+
+if your option is a checkbox, choose TypeOption = 1 and ValueOption = true if it's checked and false if unchecked
+if your option is a text field, choose TypeOption = 0 and ValueOption = your text option
 
 ## How to set association filter
 ### Exemple 1
