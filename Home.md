@@ -1,6 +1,11 @@
-| **Name** | **Filter By External Association** | **Version** | 1.3 |
-| --- | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL |
+| **Name** | **Filter By External Association** | **Version** |
+| --- | --- | --- |
+| **Updated by** | Mathias PFAUWADEL |  1.9x |
+
+## Patch Notes
+
+1.9 : Can use other custom layout
+1.8 : Adding filter out, cutting empty branch, CSS fix
 
 ## Description 
 Allow you to filter items on a node depending on an association
