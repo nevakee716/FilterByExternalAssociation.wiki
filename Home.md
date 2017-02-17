@@ -31,7 +31,8 @@ Element need to have all selected association of an association type to be displ
 ### Display if at least one association in all association type : 
 Element need to have at least one association in all association type to be displayed
 
-### Use Layout : Set the layout javascript class name you want to use to display this node
+### Use Layout : 
+Set the layout javascript class name you want to use to display this node
 
 ### Others Option : 
 If Use Layout is a custom layout, you can pass custom option by here following this schema =>
