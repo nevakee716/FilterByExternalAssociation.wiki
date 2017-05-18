@@ -20,10 +20,10 @@ https://github.com/casewise/cpm/wiki
 Set the layout javascript class name you want to use to display this node
 
 ### Filter In : 
-Set the id(s) of the node(s) which should be display if the association exists
+Set the id(s) of the node(s) which should be display if the association exists. Splitter caracter is a ;
 
 ### Filter Out: 
-Set the id(s) of the node(s) which should be display if the association doesn't exists
+Set the id(s) of the node(s) which should be display if the association doesn't exists. Splitter caracter is a ;
 
 ### Display if all selected association of an association type : 
 Element need to have all selected association of an association type to be displayed
