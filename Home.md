@@ -11,6 +11,9 @@
 ## Description 
 Allow you to filter items on a node depending on an association
 
+Important : this filter need to have the search in page activated
+and it only work on indexPage
+
 ## Installation
 https://github.com/casewise/cpm/wiki
 
