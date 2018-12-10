@@ -1,8 +1,10 @@
 | **Name** | **Filter By External Association** | **Version** |
 | --- | --- | --- |
-| **Updated by** | Mathias PFAUWADEL |  1.9x |
+| **Updated by** | Mathias PFAUWADEL |  1.11x |
 
 ## Patch Notes
+
+1.11 : works on tabs
 
 1.9 : Can use other custom layout
 
